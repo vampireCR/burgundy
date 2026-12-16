@@ -1,0 +1,23 @@
+APPLE BOOK — BURGUNDY DESIGN UPDATE
+
+This is a static GitHub Pages site. No npm install or npm run build step is required.
+
+1. Upload the complete contents of this folder to the root of the existing GitHub Pages repository. Preserve the assets/ and supabase/ directories.
+2. The new applebook-theme.js file is loaded after the existing interface scripts. Keep it beside index.html.
+3. The release uses a new service-worker cache (v23-burgundy). After deployment, hard-refresh the site (Ctrl+Shift+R). If an old shell remains visible, close the installed PWA/browser tab and reopen it once.
+4. No new Supabase migration is required for this visual update. Existing Chronicle and profile-GIF migrations remain unchanged.
+
+Design and behavior changes:
+- Restored a deep burgundy base accent and removed the cyan/blue treatment from the main interface, chat, player, Chronicle actions and glass navigation.
+- Added active-layout palette detection. Custom profile layouts provide their own accent to the Chronicle/Bulletins route; Matrix-style green and other layout colors are not overwritten by the global burgundy default.
+- Reworked the authentication background and form styling; removed the monogram badge and small branding tagline from the sign-in/register surface.
+- Restyled Edit Profile, My Profile, People cards, Messages and Chronicle surfaces.
+- Added a quick atmosphere selector to My Profile. The selected mood is saved with the existing profile record.
+- Standardized displayed dates to English (UK) formatting.
+
+Validation performed:
+- node --check passed for every external JavaScript file and all inline scripts in index.html.
+- CSS parsing passed for the base stylesheets and the injected refinement/theme style layers.
+- Local HTML references and all service-worker core files were checked.
+- Source scan found no Cyrillic text in the shipped interface source files.
+- A live browser/Supabase integration test was not completed in this environment.
